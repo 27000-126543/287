@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.ant-layout {
+  min-height: 100vh;
+}
+
+.app-logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  background: #001529;
+  padding: 0 16px;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.dashboard-stat-card {
+  text-align: center;
+  padding: 16px;
+}
+
+.dashboard-stat-card .ant-statistic-title {
+  font-size: 14px;
+  color: #666;
+}
+
+.dashboard-stat-card .ant-statistic-content {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.status-tag {
+  min-width: 70px;
+  text-align: center;
+}
+
+.page-header {
+  background: white;
+  padding: 16px 24px;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 16px;
+}
+
+.page-content {
+  padding: 0 24px 24px;
+}
+
+.table-container {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.heatmap-cell {
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.heatmap-cell:hover {
+  opacity: 0.8;
+  transform: scale(1.02);
+}
+
+.monitor-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.monitor-card .label {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.monitor-card .value {
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.temperature-normal {
+  color: #52c41a;
+}
+
+.temperature-warning {
+  color: #faad14;
+}
+
+.temperature-danger {
+  color: #ff4d4f;
+}
